@@ -119,13 +119,13 @@
 <rect x="893.2" y="501" width="0.8" height="10" rx="2" fill="#f85149" opacity="0.85"/>
 <text x="966" y="510" text-anchor="end" class="legend-text">-0.2pp</text>
 <text x="796" y="532" class="subtitle">Contributions</text>
-<text x="796" y="552" class="axis-label">2023: 39</text>
-<text x="796" y="572" class="axis-label">2024: 663</text>
-<text x="796" y="592" class="axis-label">2025: 1,792</text>
-<text x="796" y="612" class="axis-label">2026: 727</text>
-<text x="796" y="642" class="subtitle">Statistics</text>
-<text x="796" y="662" class="axis-label">Active weeks: 102</text>
-<text x="796" y="682" class="axis-label">Add/Del ratio: 1.9x</text>
-<text x="796" y="702" class="axis-label">Avg lines/wk: 17K</text>
-<text x="90" y="742" class="axis-label">Total: +1,106,377 / -591,541 lines &#xb7; 3,221 contributions &#xb7; 97 repos &#xb7; &#x2605; 41</text>
+<text x="796" y="552" class="axis-label">2024: 132</text>
+<text x="796" y="572" class="axis-label">2025: 751</text>
+<text x="796" y="592" class="axis-label">2026: 906</text>
+<text x="796" y="622" class="subtitle">Statistics</text>
+<text x="796" y="642" class="axis-label">Active weeks: 65</text>
+<text x="796" y="662" class="axis-label">Add/Del ratio: 5.1x</text>
+<text x="796" y="682" class="axis-label">Avg lines/wk: 8.3K</text>
+<text x="796" y="702" class="axis-label">Peak: 2026-11-29</text>
+<text x="90" y="742" class="axis-label">Total: +449,959 / -88,224 lines &#xb7; 1,789 contributions &#xb7; 22 repos &#xb7; &#x2605; 15</text>
 </svg>
