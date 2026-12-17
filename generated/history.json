@@ -1,0 +1,3117 @@
+[
+  {
+    "date": "2024-06-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 132,
+    "repo_count": 1,
+    "lines_added": 449,
+    "lines_deleted": 0,
+    "lines_added_month": 449,
+    "lines_deleted_month": 0,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2024-07-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 132,
+    "repo_count": 1,
+    "lines_added": 849,
+    "lines_deleted": 213,
+    "lines_added_month": 400,
+    "lines_deleted_month": 213,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2024-08-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 132,
+    "repo_count": 2,
+    "lines_added": 1128,
+    "lines_deleted": 254,
+    "lines_added_month": 279,
+    "lines_deleted_month": 41,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2024-09-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 132,
+    "repo_count": 3,
+    "lines_added": 1576,
+    "lines_deleted": 890,
+    "lines_added_month": 448,
+    "lines_deleted_month": 636,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2025-02-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 751,
+    "repo_count": 4,
+    "lines_added": 1588,
+    "lines_deleted": 890,
+    "lines_added_month": 12,
+    "lines_deleted_month": 0,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2025-03-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 751,
+    "repo_count": 5,
+    "lines_added": 4884,
+    "lines_deleted": 1989,
+    "lines_added_month": 3296,
+    "lines_deleted_month": 1099,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2025-04-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 751,
+    "repo_count": 6,
+    "lines_added": 5074,
+    "lines_deleted": 2303,
+    "lines_added_month": 190,
+    "lines_deleted_month": 314,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2025-06-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 751,
+    "repo_count": 7,
+    "lines_added": 24326,
+    "lines_deleted": 12354,
+    "lines_added_month": 19252,
+    "lines_deleted_month": 10051,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2025-07-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 751,
+    "repo_count": 8,
+    "lines_added": 24905,
+    "lines_deleted": 12828,
+    "lines_added_month": 579,
+    "lines_deleted_month": 474,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2025-08-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 751,
+    "repo_count": 9,
+    "lines_added": 34120,
+    "lines_deleted": 20502,
+    "lines_added_month": 9215,
+    "lines_deleted_month": 7674,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2025-09-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 751,
+    "repo_count": 10,
+    "lines_added": 39659,
+    "lines_deleted": 26078,
+    "lines_added_month": 5539,
+    "lines_deleted_month": 5576,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2025-10-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 751,
+    "repo_count": 11,
+    "lines_added": 44929,
+    "lines_deleted": 28828,
+    "lines_added_month": 5270,
+    "lines_deleted_month": 2750,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2025-11-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 751,
+    "repo_count": 12,
+    "lines_added": 46527,
+    "lines_deleted": 29829,
+    "lines_added_month": 1598,
+    "lines_deleted_month": 1001,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2025-12-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 751,
+    "repo_count": 13,
+    "lines_added": 50133,
+    "lines_deleted": 33088,
+    "lines_added_month": 3606,
+    "lines_deleted_month": 3259,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2026-01-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 910,
+    "repo_count": 14,
+    "lines_added": 54562,
+    "lines_deleted": 36706,
+    "lines_added_month": 4429,
+    "lines_deleted_month": 3618,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2026-02-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 910,
+    "repo_count": 15,
+    "lines_added": 56849,
+    "lines_deleted": 37019,
+    "lines_added_month": 2287,
+    "lines_deleted_month": 313,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2026-03-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 910,
+    "repo_count": 16,
+    "lines_added": 87179,
+    "lines_deleted": 51814,
+    "lines_added_month": 30330,
+    "lines_deleted_month": 14795,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2026-04-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 910,
+    "repo_count": 17,
+    "lines_added": 95095,
+    "lines_deleted": 54044,
+    "lines_added_month": 7916,
+    "lines_deleted_month": 2230,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2026-05-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 910,
+    "repo_count": 18,
+    "lines_added": 95363,
+    "lines_deleted": 54045,
+    "lines_added_month": 268,
+    "lines_deleted_month": 1,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2026-09-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 910,
+    "repo_count": 19,
+    "lines_added": 103108,
+    "lines_deleted": 56586,
+    "lines_added_month": 7745,
+    "lines_deleted_month": 2541,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2026-10-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 910,
+    "repo_count": 20,
+    "lines_added": 111934,
+    "lines_deleted": 57021,
+    "lines_added_month": 8826,
+    "lines_deleted_month": 435,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 910,
+    "repo_count": 21,
+    "lines_added": 268180,
+    "lines_deleted": 80604,
+    "lines_added_month": 156246,
+    "lines_deleted_month": 23583,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 1793,
+    "repo_count": 22,
+    "lines_added": 449976,
+    "lines_deleted": 212482,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    },
+    "lines_changed_by_week": {
+      "2024-06-09": [
+        449,
+        0
+      ],
+      "2024-07-07": [
+        180,
+        34
+      ],
+      "2024-07-14": [
+        135,
+        78
+      ],
+      "2024-07-28": [
+        85,
+        101
+      ],
+      "2024-08-18": [
+        271,
+        37
+      ],
+      "2024-08-25": [
+        8,
+        4
+      ],
+      "2024-09-15": [
+        448,
+        636
+      ],
+      "2025-02-02": [
+        12,
+        0
+      ],
+      "2025-03-16": [
+        2945,
+        838
+      ],
+      "2025-03-23": [
+        145,
+        150
+      ],
+      "2025-03-30": [
+        206,
+        111
+      ],
+      "2025-04-13": [
+        190,
+        314
+      ],
+      "2025-06-01": [
+        12,
+        5
+      ],
+      "2025-06-15": [
+        10094,
+        5422
+      ],
+      "2025-06-22": [
+        8582,
+        4597
+      ],
+      "2025-06-29": [
+        564,
+        27
+      ],
+      "2025-07-27": [
+        579,
+        474
+      ],
+      "2025-08-03": [
+        54,
+        67
+      ],
+      "2025-08-10": [
+        1571,
+        1406
+      ],
+      "2025-08-17": [
+        5772,
+        4338
+      ],
+      "2025-08-24": [
+        1439,
+        1614
+      ],
+      "2025-08-31": [
+        379,
+        249
+      ],
+      "2025-09-07": [
+        601,
+        735
+      ],
+      "2025-09-14": [
+        463,
+        262
+      ],
+      "2025-09-21": [
+        1755,
+        1994
+      ],
+      "2025-09-28": [
+        2720,
+        2585
+      ],
+      "2025-10-05": [
+        3906,
+        2379
+      ],
+      "2025-10-19": [
+        194,
+        117
+      ],
+      "2025-10-26": [
+        1170,
+        254
+      ],
+      "2025-11-02": [
+        357,
+        380
+      ],
+      "2025-11-09": [
+        121,
+        27
+      ],
+      "2025-11-16": [
+        600,
+        432
+      ],
+      "2025-11-23": [
+        502,
+        143
+      ],
+      "2025-11-30": [
+        18,
+        19
+      ],
+      "2025-12-07": [
+        22,
+        5
+      ],
+      "2025-12-21": [
+        3584,
+        3254
+      ],
+      "2026-01-04": [
+        18,
+        6
+      ],
+      "2026-01-11": [
+        2403,
+        2412
+      ],
+      "2026-01-18": [
+        1291,
+        883
+      ],
+      "2026-01-25": [
+        717,
+        317
+      ],
+      "2026-02-01": [
+        225,
+        6
+      ],
+      "2026-02-08": [
+        567,
+        159
+      ],
+      "2026-02-15": [
+        1486,
+        141
+      ],
+      "2026-02-22": [
+        9,
+        7
+      ],
+      "2026-03-01": [
+        7085,
+        4331
+      ],
+      "2026-03-08": [
+        4839,
+        1792
+      ],
+      "2026-03-15": [
+        5201,
+        2860
+      ],
+      "2026-03-22": [
+        714,
+        277
+      ],
+      "2026-03-29": [
+        12491,
+        5535
+      ],
+      "2026-04-05": [
+        5181,
+        819
+      ],
+      "2026-04-12": [
+        2712,
+        1391
+      ],
+      "2026-04-26": [
+        23,
+        20
+      ],
+      "2026-05-24": [
+        268,
+        1
+      ],
+      "2026-09-06": [
+        1846,
+        50
+      ],
+      "2026-09-13": [
+        4165,
+        2303
+      ],
+      "2026-09-27": [
+        1734,
+        188
+      ],
+      "2026-10-04": [
+        905,
+        0
+      ],
+      "2026-10-11": [
+        534,
+        432
+      ],
+      "2026-10-18": [
+        7387,
+        3
+      ],
+      "2026-11-01": [
+        4,
+        5
+      ],
+      "2026-11-15": [
+        6,
+        42
+      ],
+      "2026-11-22": [
+        11584,
+        9597
+      ],
+      "2026-11-29": [
+        144652,
+        13939
+      ],
+      "2026-12-06": [
+        42349,
+        4282
+      ],
+      "2026-12-13": [
+        139447,
+        127596
+      ]
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "synthetic": true,
+    "stargazers": 15,
+    "forks": 1,
+    "total_contributions": 910,
+    "repo_count": 22,
+    "lines_added": 449976,
+    "lines_deleted": 212482,
+    "lines_added_month": 181796,
+    "lines_deleted_month": 131878,
+    "languages": {
+      "SVG": {
+        "size": 105054,
+        "prop": 1.5071367128254245,
+        "color": "#ff9900"
+      },
+      "Python": {
+        "size": 101337,
+        "prop": 1.4538114975878123,
+        "color": "#3572A5"
+      },
+      "Markdown": {
+        "size": 6004,
+        "prop": 0.08613521449734278,
+        "color": "#083fa1"
+      },
+      "Text": {
+        "size": 17,
+        "prop": 0.00024388718295383533,
+        "color": null
+      },
+      "Rust": {
+        "size": 4929088,
+        "prop": 70.71419922656202,
+        "color": "#dea584"
+      },
+      "Shell": {
+        "size": 30253,
+        "prop": 0.43401876152366936,
+        "color": "#89e051"
+      },
+      "PowerShell": {
+        "size": 17182,
+        "prop": 0.24649821044192932,
+        "color": "#012456"
+      },
+      "Makefile": {
+        "size": 7617,
+        "prop": 0.10927580426819784,
+        "color": "#427819"
+      },
+      "C#": {
+        "size": 8183,
+        "prop": 0.11739581283007261,
+        "color": "#7355dd"
+      },
+      "PHP": {
+        "size": 477166,
+        "prop": 6.845568914197046,
+        "color": "#4F5D95"
+      },
+      "JavaScript": {
+        "size": 252117,
+        "prop": 3.616947347339535,
+        "color": "#f1e05a"
+      },
+      "CSS": {
+        "size": 46023,
+        "prop": 0.6602599894755508,
+        "color": "#663399"
+      },
+      "Dockerfile": {
+        "size": 7822,
+        "prop": 0.11221679676852352,
+        "color": "#384d54"
+      },
+      "HTML": {
+        "size": 4805,
+        "prop": 0.06893399494665757,
+        "color": "#e34c26"
+      },
+      "HCL": {
+        "size": 1306,
+        "prop": 0.018736274172806405,
+        "color": "#844FBA"
+      },
+      "TypeScript": {
+        "size": 360665,
+        "prop": 5.1742100494144125,
+        "color": "#3178c6"
+      },
+      "C": {
+        "size": 26226,
+        "prop": 0.3762461917733697,
+        "color": "#555555"
+      },
+      "CMake": {
+        "size": 572,
+        "prop": 0.008206086391152577,
+        "color": "#DA3434"
+      },
+      "Java": {
+        "size": 580173,
+        "prop": 8.323338740933853,
+        "color": "#b07219"
+      },
+      "Inno Setup": {
+        "size": 8826,
+        "prop": 0.12662048686767946,
+        "color": "#264b99"
+      }
+    },
+    "contributions_by_year": {
+      "2026": 910,
+      "2025": 751,
+      "2024": 132
+    }
+  }
+]
