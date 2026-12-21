@@ -69,54 +69,54 @@ svg {
 </defs>
 <rect x="10" y="10" id="background"/>
 <text x="42" y="65" class="title">Languages Used (By File Size)</text>
-<path d="M 290.0 430.0 L 290.00 215.00 A 215 215 0 0 1 502.24 464.32 Z" fill="#b07219" stroke="white" stroke-width="1.5"/>
-<text x="396.4" y="339.4" class="slice-label">27.6%</text>
-<path d="M 290.0 430.0 L 502.24 464.32 A 215 215 0 0 1 287.15 644.98 Z" fill="#4F5D95" stroke="white" stroke-width="1.5"/>
-<text x="379.9" y="537.0" class="slice-label">22.7%</text>
-<path d="M 290.0 430.0 L 287.15 644.98 A 215 215 0 0 1 99.44 529.55 Z" fill="#3178c6" stroke="white" stroke-width="1.5"/>
-<text x="216.8" y="549.0" class="slice-label">17.1%</text>
-<path d="M 290.0 430.0 L 99.44 529.55 A 215 215 0 0 1 90.08 350.90 Z" fill="#dea584" stroke="white" stroke-width="1.5"/>
-<text x="150.4" y="437.3" class="slice-label">13.7%</text>
-<path d="M 290.0 430.0 L 90.08 350.90 A 215 215 0 0 1 198.07 235.64 Z" fill="#f1e05a" stroke="white" stroke-width="1.5"/>
-<text x="188.0" y="334.4" class="slice-label">12.0%</text>
-<path d="M 290.0 430.0 L 198.07 235.64 A 215 215 0 0 1 225.54 224.89 Z" fill="#663399" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 225.54 224.89 A 215 215 0 0 1 243.41 220.11 Z" fill="#89e051" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 243.41 220.11 A 215 215 0 0 1 259.96 217.11 Z" fill="#555555" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 259.96 217.11 A 215 215 0 0 1 270.17 215.92 Z" fill="#012456" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 270.17 215.92 A 215 215 0 0 1 275.82 215.47 Z" fill="#264b99" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 275.82 215.47 A 215 215 0 0 1 280.83 215.20 Z" fill="#384d54" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 280.83 215.20 A 215 215 0 0 1 285.71 215.04 Z" fill="#427819" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 285.71 215.04 A 215 215 0 0 1 290.00 215.00 Z" fill="#888888" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 290.00 215.00 A 215 215 0 0 1 502.36 463.62 Z" fill="#b07219" stroke="white" stroke-width="1.5"/>
+<text x="396.3" y="339.2" class="slice-label">27.5%</text>
+<path d="M 290.0 430.0 L 502.36 463.62 A 215 215 0 0 1 288.44 644.99 Z" fill="#4F5D95" stroke="white" stroke-width="1.5"/>
+<text x="380.4" y="536.6" class="slice-label">22.6%</text>
+<path d="M 290.0 430.0 L 288.44 644.99 A 215 215 0 0 1 100.24 531.08 Z" fill="#3178c6" stroke="white" stroke-width="1.5"/>
+<text x="217.6" y="549.6" class="slice-label">17.1%</text>
+<path d="M 290.0 430.0 L 100.24 531.08 A 215 215 0 0 1 90.26 350.45 Z" fill="#dea584" stroke="white" stroke-width="1.5"/>
+<text x="150.5" y="437.7" class="slice-label">13.8%</text>
+<path d="M 290.0 430.0 L 90.26 350.45 A 215 215 0 0 1 198.24 235.57 Z" fill="#f1e05a" stroke="white" stroke-width="1.5"/>
+<text x="188.2" y="334.3" class="slice-label">11.9%</text>
+<path d="M 290.0 430.0 L 198.24 235.57 A 215 215 0 0 1 225.66 224.85 Z" fill="#663399" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 225.66 224.85 A 215 215 0 0 1 243.50 220.09 Z" fill="#89e051" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 243.50 220.09 A 215 215 0 0 1 260.02 217.10 Z" fill="#555555" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 260.02 217.10 A 215 215 0 0 1 270.21 215.91 Z" fill="#012456" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 270.21 215.91 A 215 215 0 0 1 275.85 215.47 Z" fill="#264b99" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 275.85 215.47 A 215 215 0 0 1 280.85 215.19 Z" fill="#384d54" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 280.85 215.19 A 215 215 0 0 1 285.72 215.04 Z" fill="#427819" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 285.72 215.04 A 215 215 0 0 1 290.00 215.00 Z" fill="#888888" stroke="white" stroke-width="1.5"/>
 
 <g class="legend-item" style="animation-delay: 0ms;">
 <rect x="565" y="95" width="22" height="22" rx="3" fill="#b07219"/>
 <text x="597" y="109" class="lang-name">Java</text>
-<text x="597" y="130" class="lang-pct">27.55%</text>
+<text x="597" y="130" class="lang-pct">27.50%</text>
 </g>
 <g class="legend-item" style="animation-delay: 100ms;">
 <rect x="565" y="143" width="22" height="22" rx="3" fill="#4F5D95"/>
 <text x="597" y="157" class="lang-name">PHP</text>
-<text x="597" y="178" class="lang-pct">22.66%</text>
+<text x="597" y="178" class="lang-pct">22.62%</text>
 </g>
 <g class="legend-item" style="animation-delay: 200ms;">
 <rect x="565" y="191" width="22" height="22" rx="3" fill="#3178c6"/>
 <text x="597" y="205" class="lang-name">TypeScript</text>
-<text x="597" y="226" class="lang-pct">17.13%</text>
+<text x="597" y="226" class="lang-pct">17.09%</text>
 </g>
 <g class="legend-item" style="animation-delay: 300ms;">
 <rect x="565" y="239" width="22" height="22" rx="3" fill="#dea584"/>
 <text x="597" y="253" class="lang-name">Rust</text>
-<text x="597" y="274" class="lang-pct">13.66%</text>
+<text x="597" y="274" class="lang-pct">13.82%</text>
 </g>
 <g class="legend-item" style="animation-delay: 400ms;">
 <rect x="565" y="287" width="22" height="22" rx="3" fill="#f1e05a"/>
 <text x="597" y="301" class="lang-name">JavaScript</text>
-<text x="597" y="322" class="lang-pct">11.97%</text>
+<text x="597" y="322" class="lang-pct">11.95%</text>
 </g>
 <g class="legend-item" style="animation-delay: 500ms;">
 <rect x="565" y="335" width="22" height="22" rx="3" fill="#663399"/>
 <text x="597" y="349" class="lang-name">CSS</text>
-<text x="597" y="370" class="lang-pct">2.19%</text>
+<text x="597" y="370" class="lang-pct">2.18%</text>
 </g>
 <g class="legend-item" style="animation-delay: 600ms;">
 <rect x="565" y="383" width="22" height="22" rx="3" fill="#89e051"/>
@@ -126,7 +126,7 @@ svg {
 <g class="legend-item" style="animation-delay: 700ms;">
 <rect x="565" y="431" width="22" height="22" rx="3" fill="#555555"/>
 <text x="597" y="445" class="lang-name">C</text>
-<text x="597" y="466" class="lang-pct">1.25%</text>
+<text x="597" y="466" class="lang-pct">1.24%</text>
 </g>
 <g class="legend-item" style="animation-delay: 800ms;">
 <rect x="565" y="479" width="22" height="22" rx="3" fill="#012456"/>
