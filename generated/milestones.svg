@@ -13,67 +13,73 @@
 <text x="20" y="50" class="ms-title">🏆 Milestones</text>
 <text x="20" y="78" class="ms-sub">Achievements automatically detected from activity data</text>
 <line x1="500" y1="108" x2="500" y2="707" stroke="#21262d" stroke-width="1" opacity="0.5"/>
-<line x1="50" y1="110" x2="50" y2="705" stroke="#21262d" stroke-width="2"/>
-<line x1="550" y1="110" x2="550" y2="705" stroke="#21262d" stroke-width="2"/>
+<line x1="50" y1="110" x2="50" y2="702" stroke="#21262d" stroke-width="2"/>
+<line x1="550" y1="110" x2="550" y2="600" stroke="#21262d" stroke-width="2"/>
 <g class="ms-row" style="animation-delay:0ms;">
-<circle cx="50" cy="161" r="12" fill="#bc8cff" opacity="0.85"/>
-<line x1="62" y1="161" x2="88" y2="161" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
-<text x="94" y="152" class="ms-label">🎯 100 Contributions</text>
-<text x="94" y="181" class="ms-date">2024-06-28  ·  1,797</text>
+<circle cx="50" cy="151" r="12" fill="#bc8cff" opacity="0.85"/>
+<line x1="62" y1="151" x2="88" y2="151" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
+<text x="94" y="142" class="ms-label">🎯 100 Contributions</text>
+<text x="94" y="171" class="ms-date">2024-06-28  ·  1,797</text>
 </g>
 <g class="ms-row" style="animation-delay:60ms;">
-<circle cx="550" cy="161" r="12" fill="#bc8cff" opacity="0.85"/>
-<line x1="562" y1="161" x2="588" y2="161" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
-<text x="594" y="152" class="ms-label">🎯 250 Contributions</text>
-<text x="594" y="181" class="ms-date">2024-06-28  ·  1,797</text>
+<circle cx="550" cy="151" r="12" fill="#bc8cff" opacity="0.85"/>
+<line x1="562" y1="151" x2="588" y2="151" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
+<text x="594" y="142" class="ms-label">🎯 250 Contributions</text>
+<text x="594" y="171" class="ms-date">2024-06-28  ·  1,797</text>
 </g>
 <g class="ms-row" style="animation-delay:120ms;">
-<circle cx="50" cy="284" r="12" fill="#bc8cff" opacity="0.85"/>
-<line x1="62" y1="284" x2="88" y2="284" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
-<text x="94" y="275" class="ms-label">🎯 500 Contributions</text>
-<text x="94" y="304" class="ms-date">2024-06-28  ·  1,797</text>
+<circle cx="50" cy="253" r="12" fill="#bc8cff" opacity="0.85"/>
+<line x1="62" y1="253" x2="88" y2="253" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
+<text x="94" y="244" class="ms-label">🎯 500 Contributions</text>
+<text x="94" y="273" class="ms-date">2024-06-28  ·  1,797</text>
 </g>
 <g class="ms-row" style="animation-delay:180ms;">
-<circle cx="550" cy="284" r="12" fill="#bc8cff" opacity="0.85"/>
-<line x1="562" y1="284" x2="588" y2="284" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
-<text x="594" y="275" class="ms-label">🎯 1,000 Contributions</text>
-<text x="594" y="304" class="ms-date">2024-06-28  ·  1,797</text>
+<circle cx="550" cy="253" r="12" fill="#bc8cff" opacity="0.85"/>
+<line x1="562" y1="253" x2="588" y2="253" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
+<text x="594" y="244" class="ms-label">🎯 1,000 Contributions</text>
+<text x="594" y="273" class="ms-date">2024-06-28  ·  1,797</text>
 </g>
 <g class="ms-row" style="animation-delay:240ms;">
-<circle cx="50" cy="407" r="12" fill="#bc8cff" opacity="0.85"/>
-<line x1="62" y1="407" x2="88" y2="407" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
-<text x="94" y="398" class="ms-label">🎯 1,500 Contributions</text>
-<text x="94" y="427" class="ms-date">2024-06-28  ·  1,797</text>
+<circle cx="50" cy="355" r="12" fill="#bc8cff" opacity="0.85"/>
+<line x1="62" y1="355" x2="88" y2="355" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
+<text x="94" y="346" class="ms-label">🎯 1,500 Contributions</text>
+<text x="94" y="375" class="ms-date">2024-06-28  ·  1,797</text>
 </g>
 <g class="ms-row" style="animation-delay:300ms;">
-<circle cx="550" cy="407" r="12" fill="#e3b341" opacity="0.85"/>
-<line x1="562" y1="407" x2="588" y2="407" stroke="#e3b341" stroke-width="2" opacity="0.5"/>
-<text x="594" y="398" class="ms-label">⭐ 1 Stars</text>
-<text x="594" y="427" class="ms-date">2024-06-28  ·  15 stars</text>
+<circle cx="550" cy="355" r="12" fill="#e3b341" opacity="0.85"/>
+<line x1="562" y1="355" x2="588" y2="355" stroke="#e3b341" stroke-width="2" opacity="0.5"/>
+<text x="594" y="346" class="ms-label">⭐ 1 Stars</text>
+<text x="594" y="375" class="ms-date">2024-06-28  ·  15 stars</text>
 </g>
 <g class="ms-row" style="animation-delay:360ms;">
-<circle cx="50" cy="530" r="12" fill="#e3b341" opacity="0.85"/>
-<line x1="62" y1="530" x2="88" y2="530" stroke="#e3b341" stroke-width="2" opacity="0.5"/>
-<text x="94" y="521" class="ms-label">⭐ 5 Stars</text>
-<text x="94" y="550" class="ms-date">2024-06-28  ·  15 stars</text>
+<circle cx="50" cy="457" r="12" fill="#e3b341" opacity="0.85"/>
+<line x1="62" y1="457" x2="88" y2="457" stroke="#e3b341" stroke-width="2" opacity="0.5"/>
+<text x="94" y="448" class="ms-label">⭐ 5 Stars</text>
+<text x="94" y="477" class="ms-date">2024-06-28  ·  15 stars</text>
 </g>
 <g class="ms-row" style="animation-delay:420ms;">
-<circle cx="550" cy="530" r="12" fill="#e3b341" opacity="0.85"/>
-<line x1="562" y1="530" x2="588" y2="530" stroke="#e3b341" stroke-width="2" opacity="0.5"/>
-<text x="594" y="521" class="ms-label">⭐ 10 Stars</text>
-<text x="594" y="550" class="ms-date">2024-06-28  ·  15 stars</text>
+<circle cx="550" cy="457" r="12" fill="#e3b341" opacity="0.85"/>
+<line x1="562" y1="457" x2="588" y2="457" stroke="#e3b341" stroke-width="2" opacity="0.5"/>
+<text x="594" y="448" class="ms-label">⭐ 10 Stars</text>
+<text x="594" y="477" class="ms-date">2024-06-28  ·  15 stars</text>
 </g>
 <g class="ms-row" style="animation-delay:480ms;">
-<circle cx="50" cy="653" r="12" fill="#58a6ff" opacity="0.85"/>
-<line x1="62" y1="653" x2="88" y2="653" stroke="#58a6ff" stroke-width="2" opacity="0.5"/>
-<text x="94" y="644" class="ms-label">📁 5 Repos</text>
-<text x="94" y="673" class="ms-date">2025-03-28  ·  5 repos</text>
+<circle cx="50" cy="559" r="12" fill="#58a6ff" opacity="0.85"/>
+<line x1="62" y1="559" x2="88" y2="559" stroke="#58a6ff" stroke-width="2" opacity="0.5"/>
+<text x="94" y="550" class="ms-label">📁 5 Repos</text>
+<text x="94" y="579" class="ms-date">2025-03-28  ·  5 repos</text>
 </g>
 <g class="ms-row" style="animation-delay:540ms;">
-<circle cx="550" cy="653" r="12" fill="#58a6ff" opacity="0.85"/>
-<line x1="562" y1="653" x2="588" y2="653" stroke="#58a6ff" stroke-width="2" opacity="0.5"/>
-<text x="594" y="644" class="ms-label">📁 10 Repos</text>
-<text x="594" y="673" class="ms-date">2025-10-28  ·  10 repos</text>
+<circle cx="550" cy="559" r="12" fill="#58a6ff" opacity="0.85"/>
+<line x1="562" y1="559" x2="588" y2="559" stroke="#58a6ff" stroke-width="2" opacity="0.5"/>
+<text x="594" y="550" class="ms-label">📁 10 Repos</text>
+<text x="594" y="579" class="ms-date">2025-10-28  ·  10 repos</text>
 </g>
-<text x="990" y="748" text-anchor="end" class="ms-date">Updated 2026-12-22</text>
+<g class="ms-row" style="animation-delay:600ms;">
+<circle cx="50" cy="661" r="12" fill="#bc8cff" opacity="0.85"/>
+<line x1="62" y1="661" x2="88" y2="661" stroke="#bc8cff" stroke-width="2" opacity="0.5"/>
+<text x="94" y="652" class="ms-label">🎯 2,000 Contributions</text>
+<text x="94" y="681" class="ms-date">2026-12-23  ·  2,182</text>
+</g>
+<text x="990" y="748" text-anchor="end" class="ms-date">Updated 2026-12-23</text>
 </svg>
