@@ -13,51 +13,61 @@
 <text x="20" y="50" class="ach-title">🎖️ Top Rankings &amp; Records</text>
 <text x="20" y="78" class="ach-sub">Highlights automatically derived from GitHub activity data</text>
 <line x1="500" y1="112" x2="500" y2="703" stroke="#21262d" stroke-width="1" opacity="0.5"/>
-<rect x="12" y="110" width="6" height="103" rx="2" fill="#e3b341" opacity="0.9" class="ach-row" style="animation-delay:0ms;"/>
+<rect x="12" y="110" width="6" height="82" rx="2" fill="#e3b341" opacity="0.9" class="ach-row" style="animation-delay:0ms;"/>
 <g class="ach-row" style="animation-delay:30ms;">
 <text x="34" y="138" class="ach-label">🏆 Most Active Year: 2026</text>
 <text x="34" y="164" class="ach-value">1,301 contributions</text>
 </g>
-<rect x="512" y="110" width="6" height="103" rx="2" fill="#e3b341" opacity="0.9" class="ach-row" style="animation-delay:55ms;"/>
+<rect x="512" y="110" width="6" height="82" rx="2" fill="#e3b341" opacity="0.9" class="ach-row" style="animation-delay:55ms;"/>
 <g class="ach-row" style="animation-delay:85ms;">
 <text x="534" y="138" class="ach-label">💻 Top Language 2026: Java</text>
 <text x="534" y="164" class="ach-value">27.6% of code</text>
 </g>
-<rect x="12" y="233" width="6" height="103" rx="2" fill="#c0c0c0" opacity="0.9" class="ach-row" style="animation-delay:110ms;"/>
+<rect x="12" y="212" width="6" height="82" rx="2" fill="#c0c0c0" opacity="0.9" class="ach-row" style="animation-delay:110ms;"/>
 <g class="ach-row" style="animation-delay:140ms;">
-<text x="34" y="261" class="ach-label">💻 Top Language 2025: Java</text>
-<text x="34" y="287" class="ach-value">27.6% of code</text>
+<text x="34" y="240" class="ach-label">💻 Top Language 2025: Java</text>
+<text x="34" y="266" class="ach-value">27.6% of code</text>
 </g>
-<rect x="512" y="233" width="6" height="103" rx="2" fill="#cd7f32" opacity="0.9" class="ach-row" style="animation-delay:165ms;"/>
+<rect x="512" y="212" width="6" height="82" rx="2" fill="#cd7f32" opacity="0.9" class="ach-row" style="animation-delay:165ms;"/>
 <g class="ach-row" style="animation-delay:195ms;">
-<text x="534" y="261" class="ach-label">💻 Top Language 2024: Java</text>
-<text x="534" y="287" class="ach-value">27.6% of code</text>
+<text x="534" y="240" class="ach-label">💻 Top Language 2024: Java</text>
+<text x="534" y="266" class="ach-value">27.6% of code</text>
 </g>
-<rect x="12" y="356" width="6" height="103" rx="2" fill="#f85149" opacity="0.9" class="ach-row" style="animation-delay:220ms;"/>
+<rect x="12" y="314" width="6" height="82" rx="2" fill="#f85149" opacity="0.9" class="ach-row" style="animation-delay:220ms;"/>
 <g class="ach-row" style="animation-delay:250ms;">
-<text x="34" y="384" class="ach-label">🔥 Peak Week: 2026-11-22</text>
-<text x="34" y="410" class="ach-value">+11,584 / -9,597 lines</text>
+<text x="34" y="342" class="ach-label">🔥 Peak Week: 2026-11-22</text>
+<text x="34" y="368" class="ach-value">+11,584 / -9,597 lines</text>
 </g>
-<rect x="512" y="356" width="6" height="103" rx="2" fill="#3fb950" opacity="0.9" class="ach-row" style="animation-delay:275ms;"/>
+<rect x="512" y="314" width="6" height="82" rx="2" fill="#3fb950" opacity="0.9" class="ach-row" style="animation-delay:275ms;"/>
 <g class="ach-row" style="animation-delay:305ms;">
-<text x="534" y="384" class="ach-label">📝 Total Lines Written (all-time)</text>
-<text x="534" y="410" class="ach-value">+159,437 added / -74,366 deleted</text>
+<text x="534" y="342" class="ach-label">📝 Total Lines Written (all-time)</text>
+<text x="534" y="368" class="ach-value">+159,437 added / -74,366 deleted</text>
 </g>
-<rect x="12" y="479" width="6" height="103" rx="2" fill="#58a6ff" opacity="0.9" class="ach-row" style="animation-delay:330ms;"/>
+<rect x="12" y="416" width="6" height="82" rx="2" fill="#58a6ff" opacity="0.9" class="ach-row" style="animation-delay:330ms;"/>
 <g class="ach-row" style="animation-delay:360ms;">
-<text x="34" y="507" class="ach-label">⚖️ Add / Delete Ratio</text>
-<text x="34" y="533" class="ach-value">2.14x (higher = more net new code)</text>
+<text x="34" y="444" class="ach-label">⚖️ Add / Delete Ratio</text>
+<text x="34" y="470" class="ach-value">2.14x (higher = more net new code)</text>
 </g>
-<rect x="512" y="479" width="6" height="103" rx="2" fill="#e3b341" opacity="0.9" class="ach-row" style="animation-delay:385ms;"/>
+<rect x="512" y="416" width="6" height="82" rx="2" fill="#3fb950" opacity="0.9" class="ach-row" style="animation-delay:385ms;"/>
 <g class="ach-row" style="animation-delay:415ms;">
-<text x="534" y="507" class="ach-label">⭐ Peak Stars</text>
-<text x="534" y="533" class="ach-value">15 stars across all repos</text>
+<text x="534" y="444" class="ach-label">📈 Fastest Growing Language</text>
+<text x="534" y="470" class="ach-value">PHP (+2.0pp)</text>
 </g>
-<rect x="12" y="602" width="6" height="103" rx="2" fill="#bc8cff" opacity="0.9" class="ach-row" style="animation-delay:440ms;"/>
+<rect x="12" y="518" width="6" height="82" rx="2" fill="#f85149" opacity="0.9" class="ach-row" style="animation-delay:440ms;"/>
 <g class="ach-row" style="animation-delay:470ms;">
-<text x="34" y="630" class="ach-label">📦 Peak Repository Count</text>
-<text x="34" y="656" class="ach-value">21 repos</text>
+<text x="34" y="546" class="ach-label">📉 Most Reduced Language</text>
+<text x="34" y="572" class="ach-value">Java (-2.1pp)</text>
+</g>
+<rect x="512" y="518" width="6" height="82" rx="2" fill="#e3b341" opacity="0.9" class="ach-row" style="animation-delay:495ms;"/>
+<g class="ach-row" style="animation-delay:525ms;">
+<text x="534" y="546" class="ach-label">⭐ Peak Stars</text>
+<text x="534" y="572" class="ach-value">15 stars across all repos</text>
+</g>
+<rect x="12" y="620" width="6" height="82" rx="2" fill="#bc8cff" opacity="0.9" class="ach-row" style="animation-delay:550ms;"/>
+<g class="ach-row" style="animation-delay:580ms;">
+<text x="34" y="648" class="ach-label">📦 Peak Repository Count</text>
+<text x="34" y="674" class="ach-value">21 repos</text>
 </g>
 <line x1="8" y1="715" x2="992" y2="715" stroke="#21262d" stroke-width="1"/>
-<text x="990" y="748" text-anchor="end" class="ach-note">Updated 2026-12-27</text>
+<text x="990" y="748" text-anchor="end" class="ach-note">Updated 2026-12-28</text>
 </svg>
