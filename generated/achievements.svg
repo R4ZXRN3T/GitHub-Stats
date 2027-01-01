@@ -20,17 +20,17 @@
 </g>
 <rect x="512" y="110" width="6" height="82" rx="2" fill="#e3b341" opacity="0.9" class="ach-row" style="animation-delay:55ms;"/>
 <g class="ach-row" style="animation-delay:85ms;">
-<text x="534" y="138" class="ach-label">💻 Top Language 2026: Java</text>
-<text x="534" y="164" class="ach-value">27.6% of code</text>
+<text x="534" y="138" class="ach-label">💻 Top Language 2027: Java</text>
+<text x="534" y="164" class="ach-value">25.5% of code</text>
 </g>
 <rect x="12" y="212" width="6" height="82" rx="2" fill="#c0c0c0" opacity="0.9" class="ach-row" style="animation-delay:110ms;"/>
 <g class="ach-row" style="animation-delay:140ms;">
-<text x="34" y="240" class="ach-label">💻 Top Language 2025: Java</text>
+<text x="34" y="240" class="ach-label">💻 Top Language 2026: Java</text>
 <text x="34" y="266" class="ach-value">27.6% of code</text>
 </g>
 <rect x="512" y="212" width="6" height="82" rx="2" fill="#cd7f32" opacity="0.9" class="ach-row" style="animation-delay:165ms;"/>
 <g class="ach-row" style="animation-delay:195ms;">
-<text x="534" y="240" class="ach-label">💻 Top Language 2024: Java</text>
+<text x="534" y="240" class="ach-label">💻 Top Language 2025: Java</text>
 <text x="534" y="266" class="ach-value">27.6% of code</text>
 </g>
 <rect x="12" y="314" width="6" height="82" rx="2" fill="#f85149" opacity="0.9" class="ach-row" style="animation-delay:220ms;"/>
@@ -69,5 +69,5 @@
 <text x="34" y="674" class="ach-value">21 repos</text>
 </g>
 <line x1="8" y1="715" x2="992" y2="715" stroke="#21262d" stroke-width="1"/>
-<text x="990" y="748" text-anchor="end" class="ach-note">Updated 2026-12-31</text>
+<text x="990" y="748" text-anchor="end" class="ach-note">Updated 2027-01-01</text>
 </svg>
